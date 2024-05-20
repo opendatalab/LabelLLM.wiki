@@ -1,36 +1,36 @@
-# 1. 访问平台
-输入网址：【】
-## 1.1 登录注册
-输入手机号+验证码，进行登录或注册
+# 1. Access Platform
+Enter URL：【】
+## 1.1 Login and Register
+Enter your cell phone number + verification code to login or register
 
 ![image](https://github.com/opendatalab/LabelLLM/assets/154008929/1950490d-217a-4802-8092-5a440a59daef)
 
-# 2. 执行任务
-## 2.1 标注任务
-#### 1. 选择任务：
-选择剩余题目>0的任务进行答题，已结束的任务（标识“已结束”）不支持答题；可在任务卡片上可看到自己此任务的答题数
-#### 2. 标注任务：
-根据任务要求进行作答
+# 2. Operate
+## 2.1 Task of Labeling
+#### 1. Select a task:
+Select a task with >0 questions left to answer; closed tasks (labeled "Closed") do not support answering; you can see the number of questions you have answered for this task on the task card.
+#### 2. Labeled tasks:
+Answer according to the requirements of the task
 
-字段 | 说明
+Field | Description
 -- | --
-勾选框“此题存在问题，无法作答” | 如您发现此题存在问题无法作答，可勾选标识“此题存在问题，无法作答”，再点击“提交”，可直接进入下一题的作答
-倒计时 | 每题有最长作答时长，如到达时长，您还未完提交作答结果，当前题将自动回收，已输入内容不做保存
-按钮“退出” | 如您有事需中止作答，可点击“退出”退出标注页面，当前题将自动回收，已输入内容不做保存
-按钮“跳过” | 如您不知如何作答此题，可点击“跳过”，略过此题进入下一题的作答
-按钮“提交” | 必填项填写完整或勾选了“此题存在问题，无法作答”，方可点击
+Check the box "This question has problems and cannot be answered" | If you find that this question has problems and cannot be answered, you can check the box "This question has problems and cannot be answered" and click "Submit". If you find a question that you cannot answer, you can check the box that says "This question has a question that cannot be answered" and then click "Submit".
+Countdown | Each question has a maximum time to answer, if you have not finished submitting the answer when the time is up, the current question will be automatically recalled and the entered content will not be saved.
+Button "Exit" | If you need to stop answering, you can click "Exit" to exit the marking page, the current question will be automatically recalled, and the entered content will not be saved.
+Button "Skip" | If you don't know how to answer this question, you can click "Skip" to skip this question and go to the next one.
+Button "Submit" | Only click if you have filled in all the required fields or checked the "This question has problems and cannot be answered" box.
 
 1 | 2
 -- | --
 ![image](https://github.com/opendatalab/LabelLLM/assets/154008929/3fcfc098-20a4-48f9-b725-41b3b9c7a887) | ![image](https://github.com/opendatalab/LabelLLM/assets/154008929/53c89433-1c73-443e-b4c8-fb375ab35df3)
 
-# 3. 人员管理
-此模块仅超级管理员+管理员可见（团队的超级管理员由运营在后台配置），普通成员不可见
-#### 团队管理：
-- 查看成员：支持查看所有团队成员
-- 修改角色：支持修改成员角色，可将管理员改为普通成员/将普通成员改为管理员
-- 移除成员：移除后此用户将无法再看到指派给此团队的任务
-- 邀请成员：发送链接给用户，用户点击加入团队即可。说明：一个用户同时只可在一个团队
+# 3. Personnel Management
+This module is only visible to super admins + administrators (the super admins of the team are configured by the operation in the background), ordinary members are not visible
+#### Team Management:
+- View members: support to view all team members
+- Modify Role: Support to modify member's role, can change administrator to ordinary member/ordinary member to administrator.
+- Remove members: after removal, this user will not be able to see the tasks assigned to this team.
+- Invite members: send a link to the user, the user can click to join the team. Note: A user can only be in one team at the same time.
 
 ![image](https://github.com/opendatalab/LabelLLM/assets/154008929/8582b323-7137-4253-8fee-2dc06c54ca6a)
 
