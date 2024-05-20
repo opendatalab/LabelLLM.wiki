@@ -23,3 +23,13 @@ LabelLLM支持预标注数据的一键载入，用户可以根据实际需要对
 用户友好： 除了功能强大之外，LabelLLM还非常注重用户体验，提供直观的配置和工作流程，简化了数据标注任务的设置和分配。
 
 效率提升： 通过整合人工智能辅助的标注，LabelLLM大幅提高了标注效率。
+
+# 快速开始
+
+-  <a href="https://github.com/opendatalab/LabelLLM/wiki/%E5%B8%AE%E5%8A%A9%E4%B8%AD%E5%BF%83-%E2%80%90-%E8%BF%90%E8%90%A5%E7%AB%AF">
+    <button>帮助中心 ‐ 运营端</button>
+</a>
+
+-  <a href="https://github.com/opendatalab/LabelLLM/wiki/%E5%B8%AE%E5%8A%A9%E4%B8%AD%E5%BF%83-%E2%80%90-%E6%A0%87%E6%B3%A8%E5%91%98-%E5%AE%A1%E6%A0%B8%E5%91%98">
+    <button>帮助中心 ‐ 标注员 审核员</button>
+</a>
