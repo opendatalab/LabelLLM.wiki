@@ -3,10 +3,7 @@
 ## 1.1 Login and Register
 Enter your username + password to login or register.
 
-1 | 2
--- | --
-![image](https://github.com/opendatalab/LabelLLM/assets/154008929/84201450-046e-46b0-9469-0b9db858cac4) | ![image](https://github.com/opendatalab/LabelLLM/assets/154008929/31d76684-60bb-408d-829b-e9648a2fc82d)
-
+![fcac38a15d3c3c454a7e548e81276bd4](https://github.com/opendatalab/LabelLLM/assets/154008929/e254b4b4-6916-4e88-a741-43269e5aacac)
 
 ## 2.1 Labeling tasks
 ## 2.1.1 Creating Tasks
@@ -40,7 +37,7 @@ Dimension | Configurable Plugins | Diagram of the labeled page after configurati
 -- | -- | --
 For questions in a dialog (message-type: send) | Content Compare (support expanding and putting away the popup box for content compare via shortcut Alt+3) | ![image](https://github.com/opendatalab/LabelLLM/assets/154008929/b4cfbaf7-f05e-4547-864e-64f30fe661bf)
 
-![image](https://github.com/opendatalab/LabelLLM/assets/154008929/bb03302f-5ce6-468b-aaa0-910446c4b9b8)
+![a507b4160dbda1dd92f48879fbd81e90](https://github.com/opendatalab/LabelLLM/assets/154008929/7b9ddf1f-6073-443d-bd68-1adc51c178c2)
 
 #### Layout Configuration
 _Description: Layout configurations can be made for conversations (messages), affecting the layout of the annotation page as seen by the annotator. _
