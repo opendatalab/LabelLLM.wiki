@@ -1,13 +1,13 @@
 # 1. Access to the Platform
-Enter the URL: [ ]
+
 ## 1.1 Login and Register
-Enter your cell phone number + verification code to login or register.
+Enter your username + password to login or register.
 
 1 | 2
 -- | --
 ![image](https://github.com/opendatalab/LabelLLM/assets/154008929/84201450-046e-46b0-9469-0b9db858cac4) | ![image](https://github.com/opendatalab/LabelLLM/assets/154008929/31d76684-60bb-408d-829b-e9648a2fc82d)
 
-Note: Operation administrator can see all tasks; ordinary operation members can only see tasks they created.
+
 ## 2.1 Labeling tasks
 ## 2.1.1 Creating Tasks
 #### Step1.Fill in basic information
@@ -26,7 +26,7 @@ For the whole paragraph / dialog | multiple choice text questions (input box) mu
 For each reply in the dialog | Sort multiple-choice text questions (input box) (supports configuring whether the same serial number can be selected repeatedly) | ![image](https://github.com/opendatalab/LabelLLM/assets/154008929/e7df5a7b-4fcb-4bfe-be99-917f0e64fe54)
 for each question in a dialog | multiple choice text questions (input box) | ![image](https://github.com/opendatalab/LabelLLM/assets/154008929/bd8e2876-39e7-4485-947c-475bd059fe21)
 
-2. Upload JSON configuration: The custom dimension supports uploading JSON, please refer to [Task Configuration Format](https://aicarrier.feishu.cn/wiki/V5HCwpnmZiu2gskSmjRc6bXznad?from=from_copylink), and after the task is configured, it also supports downloading the configuration JSON of this task on the task details page. After the task is configured, you can also download the configuration JSON of the task from the task details page.
+2. Upload JSON configuration: The custom dimension supports uploading JSON, please refer to [Task Configuration Format](https://github.com/opendatalab/LabelLLM/wiki/%E4%BB%BB%E5%8A%A1%E9%85%8D%E7%BD%AE%E6%A0%BC%E5%BC%8F), and after the task is configured, it also supports downloading the configuration JSON of this task on the task details page. After the task is configured, you can also download the configuration JSON of the task from the task details page.
 
 
 1 | 2
@@ -60,7 +60,7 @@ You can preview the task after uploading data, if the configured tools or upload
 #### 2. Export configuration:
 Support to download the configuration JSON of this task
 #### 3. Data upload:
-Support uploading .jsonl file, single file within 15M. If you don't start the task after uploading, you can clear the data, once you start the task, the data can only be added but not deleted. Please preview the configuration after uploading the data to check whether the uploaded data meets the requirements.Jsonl format requirements see [Data Upload Format](https://aicarrier.feishu.cn/wiki/CuY5w1uzOim8WlkLuX5crFhVnse) , support uploading pre-labeling.
+Support uploading .jsonl file, single file within 15M. If you don't start the task after uploading, you can clear the data, once you start the task, the data can only be added but not deleted. Please preview the configuration after uploading the data to check whether the uploaded data meets the requirements.Jsonl format requirements see [Data Upload Format](https://github.com/opendatalab/LabelLLM/wiki/%E6%95%B0%E6%8D%AE%E4%B8%8A%E4%BC%A0%E6%A0%BC%E5%BC%8F) , support uploading pre-labeling.
 Note: If the uploaded data contains pre-labeling, the system will load it automatically, and the annotator can check the pre-labeling result and modify it.
 #### 4. Task distribution:
   - Countdown time for answering questions: the longest time each question stays in the user's hand, and it will be automatically recalled if it is not submitted after the time limit.
