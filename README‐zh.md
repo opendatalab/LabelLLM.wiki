@@ -1,8 +1,8 @@
-# 产品介绍
+## 产品介绍
 
 LabelLLM是一个开源的数据标注平台，致力于优化对于大型语言模型（LLM）开发不可或缺的数据标注过程。LabelLLM的设计理念旨在成为独立开发者和中小型研究团队提高标注效率的有力工具。它的核心在于通过提供全面的任务管理解决方案和多样化的多模态数据支持，简化并增强模型训练的数据注释过程的效率。
 
-# 特色功能
+## 特色功能
 
 ### 灵活的配置：
 LabelLLM以其可适应性强的框架而脱颖而出，提供了一系列可定制的任务特定工具，以满足数据标注项目的多样化需求。这种灵活性允许平台无缝集成到各种任务参数中，使其成为模型训练数据准备阶段的宝贵资产。
@@ -16,7 +16,7 @@ LabelLLM认识到数据多样性的重要性，并将其能力扩展到包括音
 ### 人工智能辅助标注：
 LabelLLM支持预标注数据的一键载入，用户可以根据实际需要对其进行细化和调整。这一特性提高了标注的效率和准确性。
 
-# 产品特性
+## 产品特性
 
 多功能性： LabelLLM为用户提供了广泛的数据标注工具，旨在处理各种任务，而不会损害标注的效果或准确性。
 
@@ -24,7 +24,7 @@ LabelLLM支持预标注数据的一键载入，用户可以根据实际需要对
 
 效率提升： 通过整合人工智能辅助的标注，LabelLLM大幅提高了标注效率。
 
-# 快速开始
+## 快速开始
 
 -  <a href="https://github.com/opendatalab/LabelLLM/wiki/%E5%B8%AE%E5%8A%A9%E4%B8%AD%E5%BF%83-%E2%80%90-%E8%BF%90%E8%90%A5%E7%AB%AF">
     <button>帮助中心 ‐ 运营端</button>
@@ -34,7 +34,7 @@ LabelLLM支持预标注数据的一键载入，用户可以根据实际需要对
     <button>帮助中心 ‐ 标注员</button>
 </a>
 
-# 本地部署
+## 本地部署
 
 1. 克隆本项目到本地或下载本项目代码压缩包。
 
@@ -62,7 +62,7 @@ http://localhost:8086/operator 管理端
 
 > 将localhost替换为对应ip地址，即可分享给其他团队成员，使其可以直接使用无需重复部署。
 
-# 技术交流
+## 技术交流
 
 欢迎加入 Opendatalab 官方微信群！
 
@@ -70,11 +70,11 @@ http://localhost:8086/operator 管理端
 
 
 
-# 友情链接
+## 友情链接
 - [LabelU](https://github.com/opendatalab/labelU)(Opendatalab另一多模态标注神器）
 
-# 配置详情
+## 配置详情
 
-后端文档 [配置文件](backend/README.md)
+后端文档 [配置文件](https://github.com/opendatalab/LabelLLM/blob/v1.0.0/backend/README.md)
 
-前端文档 [配置文件](frontend/README.md)
+前端文档 [配置文件](https://github.com/opendatalab/LabelLLM/blob/v1.0.0/frontend/README.md)
