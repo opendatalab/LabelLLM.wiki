@@ -66,9 +66,9 @@ http://localhost:8086/operator 管理端
 
 欢迎加入 Opendatalab 官方微信群！
 
-<p align="center">
-<img style="width: 400px" src="https://user-images.githubusercontent.com/25022954/208374419-2dffb701-321a-4091-944d-5d913de79a15.jpg">
-</p>
+<img width="200" alt="e353491e40a18364cc2106a5c41ae42" src="https://github.com/opendatalab/LabelLLM/assets/154008929/0b13ede9-61ed-440e-a327-6f7a6ef0f13e">
+
+
 
 # 友情链接
 - [LabelU](https://github.com/opendatalab/labelU)(Opendatalab另一多模态标注神器）
