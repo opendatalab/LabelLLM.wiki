@@ -3,7 +3,8 @@
 ## 1.1 Login and Register
 Enter your username + password to login or register
 
-![image](https://github.com/opendatalab/LabelLLM/assets/154008929/d9080e7f-4ff2-41b0-b044-ffea99cbfb64)
+<img width="1204" alt="007c8e1daac86e140d2a717a8c6b5af" src="https://github.com/opendatalab/LabelLLM/assets/154008929/106189d3-ae3f-43e1-a189-b77a010c2ee8">
+
 ## 2. Perform tasks
 ## 2.1 Labeling tasks
 #### 1. Select a task:
@@ -21,4 +22,4 @@ Button "Submit" | Click "Submit" only if you have filled in all the required fie
 
 1 | 2
 -- | --
-![63225fdcb51943f2ecedab789a91c967](https://github.com/opendatalab/LabelLLM/assets/154008929/ff43e29f-d244-49d9-ad9d-91e6bfe7174b) | ![image](https://github.com/opendatalab/LabelLLM/assets/154008929/53c89433-1c73-443e-b4c8-fb375ab35df3)
+<img width="600" alt="70544885799333761ef73aff95de207" src="https://github.com/opendatalab/LabelLLM/assets/154008929/b68efce0-7192-49f5-9273-276d45fa63bc"> | <img width="600" alt="77a14e219de2415ffa88b719808402c" src="https://github.com/opendatalab/LabelLLM/assets/154008929/957581f6-0c2c-43fd-bccf-aeae2052a16d">
