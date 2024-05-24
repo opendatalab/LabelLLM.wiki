@@ -41,11 +41,11 @@ For questions in the dialog (message-type: send) | Content Compare (support expa
 
 ![a507b4160dbda1dd92f48879fbd81e90](https://github.com/opendatalab/LabelLLM/assets/154008929/3aadf390-20ae-4302-b736-d204f437c13f)
 
-#### 布局配置
-_说明：可针对对话（messages）进行布局配置，影响标注页面标注员看到的排版布局。 _
-默认1栏，可选择配置为2栏、3栏或4栏
-_说明：多栏的排布逻辑 - 每条提问或回复一栏，按上传的顺序横向排布，超出配置栏数后换行_
-示例如下
+#### Layout Configuration
+_Description: Layout configurations can be made for conversations (messages), affecting the layout of the annotation page as seen by the annotator. _
+Default is 1 column, you can choose to configure it as 2, 3 or 4 columns.
+_ Description: Multi-column layout logic - one column for each question or reply, arranged horizontally according to the order of uploading, and line feed after exceeding the configured number of columns.
+Example
 <! --StartFragment--><div data-page-id="LmLPda8tjomVzlxZA6Mchexzn1b" data-docx-has-block-data="true"><div>
 1-column | 2-column
 -- | --
