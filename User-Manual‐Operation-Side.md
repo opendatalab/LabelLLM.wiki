@@ -5,8 +5,7 @@
 Enter your username + password to login or register.
 
 
-![image](https://github.com/opendatalab/LabelLLM/assets/154008929/19615724-3191-42b7-9ad9-ef693a537a77)
-
+<img width="800" alt="007c8e1daac86e140d2a717a8c6b5af" src="https://github.com/opendatalab/LabelLLM/assets/154008929/74fa0eda-92e3-430e-a7d3-6c22b2f47c61">
 
 ## 2.1 Labeling tasks
 ### 2.1.1 Creating tasks
@@ -14,7 +13,7 @@ Enter your username + password to login or register.
 1. Fill in the task name and description.
 2. configure labeling rules: configure how many rounds a question needs to be answered (note: if the same question requires multiple labeling, the same person will be drawn at most once)
 
-![image](https://github.com/opendatalab/LabelLLM/assets/154008929/ffe21bf0-9cab-4846-a300-bdd74bc119b3)
+<img width="800" alt="35a6967a5f3f8fd62bca08f28aa6aaa" src="https://github.com/opendatalab/LabelLLM/assets/154008929/fbcbb719-4580-481d-894b-943d3aff7a81">
 
 #### Step2. Configure the annotation tool
 #### Labeling Configuration
@@ -30,16 +29,17 @@ for each question in a dialog | multiple choice text questions (input box) | ![i
 
 1 | 2
 -- | --
-![image](https://github.com/opendatalab/LabelLLM/assets/154008929/10ea52bb-2740-4401-934d-60502c085f91) | ![image](https://github.com/opendatalab/LabelLLM/assets/154008929/8c9d079b-baba-4dd1-add7-fa1a08f551ba)
+<img width="600" alt="e1a1a6a2da001cec203d22ede855c44" src="https://github.com/opendatalab/LabelLLM/assets/154008929/ff5db596-8e58-4c21-9fcc-9838ef86bd6c"> | <img width="600" alt="5754bc378118a67dff0c30e33bc5245" src="https://github.com/opendatalab/LabelLLM/assets/154008929/905e9907-0ddf-4a0a-8d38-b8d4fb6ce326">
 
 #### Title Plugin Configuration
 _Description: plugin form, support for start-stop, default is off state_.
 
+<img width="600" alt="cc09badbf268b7315ac7d15056d7411" src="https://github.com/opendatalab/LabelLLM/assets/154008929/3b38c103-f348-448f-b7e9-0a502d731d43">
+
 Dimension | Configurable Plugins | Diagram of the labeled page after configuration
 -- | -- | --
-For questions in the dialog (message-type: send) | Content Compare (support expanding and putting away the popup box for content compare by shortcut key Alt+3) | ![image](https://github.com/opendatalab/LabelLLM/assets/154008929/b4cfbaf7-f05e-4547-864e-64f30fe661bf)
+For questions in the dialog (message-type: send) | Content Compare (support expanding and putting away the popup box for content compare by shortcut key Alt+3) |  <img width="865" alt="ca32b0dd16d86e93b70c28cf78a217d" src="https://github.com/opendatalab/LabelLLM/assets/154008929/763d3061-2b1f-42ad-a175-060b78bf96d5">
 
-![a507b4160dbda1dd92f48879fbd81e90](https://github.com/opendatalab/LabelLLM/assets/154008929/3aadf390-20ae-4302-b736-d204f437c13f)
 
 #### Layout Configuration
 _Description: Layout configurations can be made for conversations (messages), affecting the layout of the annotation page as seen by the annotator. _
@@ -71,7 +71,7 @@ Note: The tool configuration in the task information cannot be modified after th
 
 1 | 2
 -- | --
-![image](https://github.com/opendatalab/LabelLLM/assets/154008929/66ca0e52-d981-452b-87e4-5cf84ab0e40f) | ![image](https://github.com/opendatalab/LabelLLM/assets/154008929/bfea280e-2308-407f-86cf-c63559d987d3)
+<img width="600" alt="c5198198bf96fa626237ca427c380a0" src="https://github.com/opendatalab/LabelLLM/assets/154008929/c12fe9d0-73ff-4f68-9bdf-4a44b3dca5b0"> |<img width="600" alt="535d9aaa3b18e32d4ad9dbc6a5b484a" src="https://github.com/opendatalab/LabelLLM/assets/154008929/5b435ae5-35ac-4297-af75-7e49becb8284">
 
 ### 2.1.3 Viewing Progress
 #### 1. Data upload:
@@ -99,7 +99,7 @@ Support downloading annotation results + annotation records (see who annotated e
 
 1 | 2
 -- | --
-![image](https://github.com/opendatalab/LabelLLM/assets/154008929/fe3fd1bd-e06d-4dd0-9aca-341ca7d20f6f) | ![image](https://github.com/opendatalab/LabelLLM/assets/154008929/f77e5d4f-68cd-480d-8281-93e597da0ee2)
+<img width="600" alt="1234754efad48f3f6f8e344fb36dd09" src="https://github.com/opendatalab/LabelLLM/assets/154008929/196d4911-fab3-4181-a705-bfcb83e43c40"> | <img width="600" alt="61491ca503c64dcbe94c3543520bfdd" src="https://github.com/opendatalab/LabelLLM/assets/154008929/0d053d08-418c-4075-ae1c-583611dfe058">
 
 # 3. User Management
 This module is only visible to Operations Administrators
@@ -113,8 +113,8 @@ Support to add new executive team.
   2. Remove Member: After removed, this user will not be able to see the tasks assigned to this team, and this user will be added to the "Default Team" automatically.
 
 1 | 2
--- Remove a member: After removing a member, the user will no longer be able to see the tasks assigned to this team.
-This user will automatically be added to the "Default Team" 1 | 2 -- | -- ![0deebd497c71f62f82c3eee3d2a21c9f](https://github.com/opendatalab/LabelLLM/assets/154008929/259bd1b2-529c-4c22-9b04-8cb73818f6cd) | <img width="1210" alt="fd63ab9bd6bb293e7122f8dc00b1e6e6" src="https://github.com/opendatalab/LabelLLM/assets/154008929/c0190ccf-b887-4144-bd0b-9b5a4f9769eb">
+-- | --
+<img width="600" alt="c7f7b4f882bb584eb11f42bb9755a68" src="https://github.com/opendatalab/LabelLLM/assets/154008929/52a9cc36-c1e0-4cfa-bca9-c28b207c0e5d">| <img width="600" alt="7580043acdde35a300a6db8ed5a1845" src="https://github.com/opendatalab/LabelLLM/assets/154008929/91a11fa8-a2c5-45bf-bed5-d98389b5ebcb">
 
 ## 3.2 Operations Staff
 Description: The management of the background operation members, after adding this user has the right to access the background.
@@ -125,4 +125,4 @@ Description: The management of the background operation members, after adding th
 
 1 | 2
 -- | --
-![6876d5d8d0f2b5bf68638612c5593830](https://github.com/opendatalab/LabelLLM/assets/154008929/d6badf5a-8e8a-4922-89f6-febc4aaf0bf5) | ![560f963973a058fbbf93c5018d2f8831](https://github.com/opendatalab/LabelLLM/assets/154008929/770a6a6a-ac5f-462f-8b94-b7d2a68b2f71)
+<img width="600" alt="76fb44ae3d59703b042f93e2a86dd6d" src="https://github.com/opendatalab/LabelLLM/assets/154008929/3f8ae9d4-55ba-4e7f-8eb3-f0e6153f9cca"> | <img width="600" alt="85ebf3427b89fbea813ac7608f59d33" src="https://github.com/opendatalab/LabelLLM/assets/154008929/2272c435-e079-44d0-887f-49671b6ec8bf">
