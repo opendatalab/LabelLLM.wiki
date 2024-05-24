@@ -68,3 +68,4 @@ http://localhost:8086/operator 管理端
 </p>
 
 # 友情链接
+- [LabelU](https://github.com/opendatalab/labelU)(Opendatalab另一多模态标注神器）
