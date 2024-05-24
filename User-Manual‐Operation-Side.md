@@ -33,7 +33,7 @@ for each question in a dialog | multiple choice text questions (input box) | ![i
 ![image](https://github.com/opendatalab/LabelLLM/assets/154008929/10ea52bb-2740-4401-934d-60502c085f91) | ![image](https://github.com/opendatalab/LabelLLM/assets/154008929/8c9d079b-baba-4dd1-add7-fa1a08f551ba)
 
 #### Title Plugin Configuration
-___ Description: plugin form, support for start-stop, default is off state_.
+_Description: plugin form, support for start-stop, default is off state_.
 
 Dimension | Configurable Plugins | Diagram of the labeled page after configuration
 -- | -- | --
@@ -46,7 +46,8 @@ _Description: Layout configurations can be made for conversations (messages), af
 Default is 1 column, you can choose to configure it as 2, 3 or 4 columns.
 _ Description: Multi-column layout logic - one column for each question or reply, arranged horizontally according to the order of uploading, and line feed after exceeding the configured number of columns.
 Example
-<! --StartFragment--><div data-page-id="LmLPda8tjomVzlxZA6Mchexzn1b" data-docx-has-block-data="true"><div>
+
+<!--StartFragment--><div data-page-id="LmLPda8tjomVzlxZA6Mchexzn1b" data-docx-has-block-data="true"><div>
 1-column | 2-column
 -- | --
 ![image](https://github.com/opendatalab/LabelLLM/assets/154008929/f04ffee7-a5a3-4ea8-8f51-b6bb2c960f35) | ![image](https://github.com/opendatalab/LabelLLM/assets/154008929/5b020d18-6306-4d8b-9992-003c9fa00362)
