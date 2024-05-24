@@ -32,12 +32,12 @@ for each question in a dialog | multiple choice text questions (input box) | ![i
 -- | --
 ![image](https://github.com/opendatalab/LabelLLM/assets/154008929/10ea52bb-2740-4401-934d-60502c085f91) | ![image](https://github.com/opendatalab/LabelLLM/assets/154008929/8c9d079b-baba-4dd1-add7-fa1a08f551ba)
 
-#### 题目插件配置
-_说明：插件形式，支持启停，默认为关闭状态_
+#### Title Plugin Configuration
+___ Description: plugin form, support for start-stop, default is off state_.
 
-维度 | 可配置的插件 | 配置后标注页面的示意图
+Dimension | Configurable Plugins | Diagram of the labeled page after configuration
 -- | -- | --
-针对对话中的提问（message-type：send） | 内容对比（支持通过快捷键Alt+3对内容对比的弹框进行展开收起） | ![image](https://github.com/opendatalab/LabelLLM/assets/154008929/b4cfbaf7-f05e-4547-864e-64f30fe661bf)
+For questions in the dialog (message-type: send) | Content Compare (support expanding and putting away the popup box for content compare by shortcut key Alt+3) | ![image](https://github.com/opendatalab/LabelLLM/assets/154008929/b4cfbaf7-f05e-4547-864e-64f30fe661bf)
 
 ![a507b4160dbda1dd92f48879fbd81e90](https://github.com/opendatalab/LabelLLM/assets/154008929/3aadf390-20ae-4302-b736-d204f437c13f)
 
