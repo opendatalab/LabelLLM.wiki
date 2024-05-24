@@ -55,8 +55,11 @@ MINIO_ACCESS_KEY_ID = MekKrisWUnFFtsEk
 MINIO_ACCESS_KEY_SECRET = XK4uxD1czzYFJCRTcM70jVrchccBdy6C
 
 6. 打开浏览器，访问以下地址即可进入：
+
 http://localhost:8086/supplier 标注端
+
 http://localhost:8086/operator 管理端
+
 > 将localhost替换为对应ip地址，即可分享给其他团队成员，使其可以直接使用无需重复部署。
 
 # 技术交流
@@ -69,3 +72,9 @@ http://localhost:8086/operator 管理端
 
 # 友情链接
 - [LabelU](https://github.com/opendatalab/labelU)(Opendatalab另一多模态标注神器）
+
+# 配置详情
+
+后端文档 [配置文件](backend/README.md)
+
+前端文档 [配置文件](frontend/README.md)
