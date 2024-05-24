@@ -49,3 +49,22 @@ docker compose up
 
 4. 打开浏览器，访问Localhost:9001
 > 用户名：user  密码：password
+
+5. 修改Access key 为：
+MINIO_ACCESS_KEY_ID = MekKrisWUnFFtsEk
+MINIO_ACCESS_KEY_SECRET = XK4uxD1czzYFJCRTcM70jVrchccBdy6C
+
+6. 打开浏览器，访问以下地址即可进入：
+http://localhost:8086/supplier 标注端
+http://localhost:8086/operator 管理端
+> 将localhost替换为对应ip地址，即可分享给其他团队成员，使其可以直接使用无需重复部署。
+
+# 技术交流
+
+欢迎加入 Opendatalab 官方微信群！
+
+<p align="center">
+<img style="width: 400px" src="https://user-images.githubusercontent.com/25022954/208374419-2dffb701-321a-4091-944d-5d913de79a15.jpg">
+</p>
+
+# 友情链接
