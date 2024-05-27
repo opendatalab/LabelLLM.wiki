@@ -1,8 +1,3 @@
-<div align="center">
-  <video width="800"height="800" controls>
-    <source src="https://github.com/opendatalab/LabelLLM/assets/154008929/2280f1cb-9ecd-4fe0-a98c-0a6ead5d21f0" type="video/mp4">
-  </video>
-</div>
 
 <div align="center">
 <article style="display: flex; flex-direction: column; align-items: center; justify-content: center;">
@@ -32,7 +27,10 @@ LabelLLM以其可适应性强的框架而脱颖而出，提供了一系列可定
 #### 多模态数据支持
 LabelLLM认识到数据多样性的重要性，并将其能力扩展到包括音频、图像和视频在内的多种数据类型。这种全面的方法确保用户可以在一个统一的平台上进行包含多种数据类型的复杂标注项目。
 
-<div align="center">
+<div align="center" style="
+    margin: 60px;
+    background: black;
+">
  <img width="30%" src="https://github.com/opendatalab/LabelLLM/assets/154008929/db4651a8-037f-4b86-8257-24dbdc4b5ed7">
 </img>
 </div>
@@ -69,6 +67,7 @@ LabelLLM支持预标注数据的一键载入，用户可以根据实际需要对
 ## 本地部署
 
 1. 克隆本项目到本地或下载本项目代码压缩包。
+> 推荐在Linux上运行，按照遇到问题请
 
 2. 安装Docker，选择对应的操作系统类型并下载安装。
 
