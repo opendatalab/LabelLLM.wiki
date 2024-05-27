@@ -4,7 +4,7 @@
  <p align="center"><img width="400" alt="LOGO(1)" src="https://github.com/opendatalab/LabelLLM/assets/154008929/86cf7026-c0d6-4cad-8be5-82ae541f9813"></p>
 <h1 style="width: 100%; text-align: center;"></h1>
     <p align="center">
-        <a href="https://github.com/opendatalab/LabelLLM/blob/main/README.md" >English</a> | 简体中文
+        <a href="https://github.com/opendatalab/LabelLLM/blob/v1.0.0/README.md" >English</a> | 简体中文
     </p>
 </article>
 
