@@ -28,7 +28,7 @@ LabelLLM以其可适应性强的框架而脱颖而出，提供了一系列可定
 LabelLLM认识到数据多样性的重要性，并将其能力扩展到包括音频、图像和视频在内的多种数据类型。这种全面的方法确保用户可以在一个统一的平台上进行包含多种数据类型的复杂标注项目。
 
 <div align="center">
- <img width="30%" src="https://github.com/opendatalab/LabelLLM/assets/154008929/d6b48bb3-6fed-423c-a5f9-5dbcc7874efd">
+ <img width="30%" src="https://github.com/opendatalab/LabelLLM/assets/154008929/db4651a8-037f-4b86-8257-24dbdc4b5ed7">
 </img>
 </div>
 
