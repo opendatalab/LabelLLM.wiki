@@ -1,4 +1,4 @@
-# 1. Access to the Platform
+# Access to the Platform
 
 
 ## 1.1 Login and Register
@@ -6,6 +6,8 @@ Enter your username + password to login or register.
 
 
 <img width="800" alt="007c8e1daac86e140d2a717a8c6b5af" src="https://github.com/opendatalab/LabelLLM/assets/154008929/74fa0eda-92e3-430e-a7d3-6c22b2f47c61">
+
+# Task Management
 
 ## 2.1 Labeling tasks
 ### 2.1.1 Creating tasks
@@ -31,14 +33,12 @@ For each question in a dialog | multiple choice, text questions (input box) | ![
 -- | --
 <img width="600" alt="e1a1a6a2da001cec203d22ede855c44" src="https://github.com/opendatalab/LabelLLM/assets/154008929/ff5db596-8e58-4c21-9fcc-9838ef86bd6c"> | <img width="600" alt="5754bc378118a67dff0c30e33bc5245" src="https://github.com/opendatalab/LabelLLM/assets/154008929/905e9907-0ddf-4a0a-8d38-b8d4fb6ce326">
 
-#### Title Plugin Configuration
+#### Plugin Configuration
 _Description: plugin form, support for start-stop, default is off state_.
-
-<img width="600" alt="cc09badbf268b7315ac7d15056d7411" src="https://github.com/opendatalab/LabelLLM/assets/154008929/3b38c103-f348-448f-b7e9-0a502d731d43">
 
 Dimension | Configurable Plugins | Diagram of the labeled page after configuration
 -- | -- | --
-For questions in the dialog (message-type: send) | Content Compare (support expanding and putting away the popup box for content compare by shortcut key Alt+3) |  <img width="865" alt="ca32b0dd16d86e93b70c28cf78a217d" src="https://github.com/opendatalab/LabelLLM/assets/154008929/763d3061-2b1f-42ad-a175-060b78bf96d5">
+For questions in the dialog (message-type: send) | Content Compare (support expanding and putting away the popup box for content compare by shortcut key Alt+3)<img width="600" alt="cc09badbf268b7315ac7d15056d7411" src="https://github.com/opendatalab/LabelLLM/assets/154008929/3b38c103-f348-448f-b7e9-0a502d731d43"> |  <img width="865" alt="ca32b0dd16d86e93b70c28cf78a217d" src="https://github.com/opendatalab/LabelLLM/assets/154008929/763d3061-2b1f-42ad-a175-060b78bf96d5">
 
 
 #### Layout Configuration
@@ -55,17 +55,17 @@ Example
 ![image](https://github.com/opendatalab/LabelLLM/assets/154008929/a6a29b88-5dcb-4747-ae03-f3544182737a) | ![image](https://github.com/opendatalab/LabelLLM/assets/154008929/fcfaf73f-dd7e-4069-b600-93d063b61572)
 
 ### 2.1.2 Assigning tasks
-#### 1. Preview configuration:
+#### 1. Preview configuration
 You can preview the task after uploading data. If the configured tools or uploaded data do not meet the requirements, please modify them before the task starts. Note: The labeling tools configured after the start of the task do not support modification.
-#### 2. Export configuration:
+#### 2. Export configuration
 Support to download the configuration JSON of this task
-#### 3. Data upload:
+#### 3. Data upload
 Support uploading .jsonl file, single file within 15M. If you don't start the task after uploading, you can clear the data, once you start the task, the data can only be added but not deleted. Please preview the configuration after uploading the data to see if the uploaded data meets the requirements.Jsonl format requirements see [data upload format](https://github.com/opendatalab/LabelLLM/wiki/%E6%95%B0%E6%8D%AE%E4%B8%8A%E4%BC%A0%) E6%A0%BC%E5%BC%8F), support upload pre-labeling.
 Note: If the uploaded data contains pre-labeling, the system will load it automatically, and the annotator can check the pre-labeling result and modify it.
-#### 4. Task distribution:
+#### 4. Task distribution
   - Countdown time for answering questions: the longest time each question stays in the user's hand, and it will be automatically recalled if it is not submitted after the time limit.
   - Execution team: specify which team to audit, only the specified team can see this task, support assigning multiple teams at the same time.
-#### 5. Start task:
+#### 5. Start task
 Once the task is started, the assigned execution team can see the labeled task, otherwise it is not visible;
 Note: The tool configuration in the task information cannot be modified after the task is started; the "Countdown" in the task distribution cannot be modified after the task is started; if you need to modify the above modules, please update them before the task is started.
 
@@ -74,24 +74,24 @@ Note: The tool configuration in the task information cannot be modified after th
 <img width="600" alt="c5198198bf96fa626237ca427c380a0" src="https://github.com/opendatalab/LabelLLM/assets/154008929/c12fe9d0-73ff-4f68-9bdf-4a44b3dca5b0"> |<img width="600" alt="535d9aaa3b18e32d4ad9dbc6a5b484a" src="https://github.com/opendatalab/LabelLLM/assets/154008929/5b435ae5-35ac-4297-af75-7e49becb8284">
 
 ### 2.1.3 Viewing Progress
-#### 1. Data upload:
+#### 1. Data upload
 Support continuously uploading new data until the end of the task
-#### 2. Total questions:
+#### 2. Total questions
 The number of questions uploaded * the number of rounds required to be labeled.
-#### 3. Number of completed questions:
+#### 3. Number of completed questions
 The number of completed questions - the number of unmet questions.
-#### 4. Marking Progress:
+#### 4. Marking Progress
 Number of questions to be marked, number of questions in the process of marking, number of questions marked completed, number of questions not meeting the standard (refers to the number of questions manually called back by the operator)
-#### 5. Marking details:
+#### 5. Marking details
   1. You can view the number of questions answered, the number of unmet questions, and the rate of unmet questions for users who have actually participated in labeling.
     - The number of unmet questions refers to the number of questions manually called back by the operator.
   2. button "View": view all the results of this person's answers
   3. button "Call back": you can specify the annotator to call back the questions marked by this annotator, the call back scope: except for the remaining questions that have been judged as "unattained".
-#### 6. Download:
+#### 6. Download
 Support downloading annotation results + annotation records (see who annotated each question, when it was annotated, etc.)
-#### 7. View questions:
+#### 7. View questions
 2 viewing modes, divided into single-question display mode + source question combination display mode (applicable to a question multiple answers, multiple answers combination view); into the viewing mode, you can view all the questions, you can also specify the scope of the question batch view or only view the questions labeled as problematic questions
-#### 8. Statistical analysis:
+#### 8. Statistical analysis
   1. data distribution: support the statistical analysis of multiple-choice questions to see the percentage of each option;
   Note: text questions, sorting questions are not supported; not up to standard (operation hit back to redo) questions are not within the scope of statistics.
   2. Data Screening: 1. single-question labeled results screening: screen out the results of the answer to the question to select a list of options; 2. source multiple results comparison: such as the existence of a question answered multiple times, support for the screening out of multiple answers are the same or there are inconsistencies in the question
@@ -101,15 +101,15 @@ Support downloading annotation results + annotation records (see who annotated e
 -- | --
 <img width="600" alt="1234754efad48f3f6f8e344fb36dd09" src="https://github.com/opendatalab/LabelLLM/assets/154008929/196d4911-fab3-4181-a705-bfcb83e43c40"> | <img width="600" alt="61491ca503c64dcbe94c3543520bfdd" src="https://github.com/opendatalab/LabelLLM/assets/154008929/0d053d08-418c-4075-ae1c-583611dfe058">
 
-# 3. User Management
+# User Management
 This module is only visible to Operations Administrators
 ## 3.1 Execution Team
 Description：Management of labeled team, can add new execution team, after adding new team, you can assign tasks (tasks assigned to which team, which team can see the tasks); the system has built-in "Default Team", new registered users join "Default Team" by default, and automatically exit "Default Team" after joining other teams. The system has a built-in "default team", new users will join the "default team" by default, and the "default team" will be exited automatically after joining other teams. _
-### Perform team management.  1:
-#### 1. Add new team:
+### Perform team management
+#### 1. Add new team
 Support to add new executive team.
-#### 2. Team member management. 1:
-  1. View Members: Support to view all team members. 2.
+#### 2. Team member management
+  1. View Members: Support to view all team members. 
   2. Remove Member: After removed, this user will not be able to see the tasks assigned to this team, and this user will be added to the "Default Team" automatically.
 
 1 | 2
