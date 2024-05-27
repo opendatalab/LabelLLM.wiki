@@ -27,7 +27,7 @@ For the whole paragraph / dialog | multiple choice, text questions (input box)<b
 For each reply in the dialog | Sort multiple-choice, text questions (input box) (supports configuring whether the same serial number can be selected repeatedly) | ![image](https://github.com/opendatalab/LabelLLM/assets/154008929/e7df5a7b-4fcb-4bfe-be99-917f0e64fe54)
 For each question in a dialog | multiple choice, text questions (input box) | ![image](https://github.com/opendatalab/LabelLLM/assets/154008929/bd8e2876-39e7-4485-947c-475bd059fe21)
 
-2. Upload JSON Configuration: The custom dimension supports uploading JSON, refer to [Task Configuration Format](https://github.com/opendatalab/LabelLLM/wiki/%E4%BB%BB%E5%8A%A1%E9%85%8D%E7%BD%AE%E6%A0%BC%) E5%BC%8F), after the task is configured, we also support downloading the configuration JSON of the task in the task details page.
+2. Upload JSON Configuration: The custom dimension supports uploading JSON, refer to [Task Configuration Format](https://github.com/opendatalab/LabelLLM/wiki/%E4%BB%BB%E5%8A%A1%E9%85%8D%E7%BD%AE%E6%A0%BC%) , after the task is configured, we also support downloading the configuration JSON of the task in the task details page.
 
 1 | 2
 -- | --
@@ -42,10 +42,13 @@ For questions in the dialog (message-type: send) | Content Compare (support expa
 
 
 #### Layout Configuration
-_Description: Layout configurations can be made for conversations (messages), affecting the layout of the annotation page as seen by the annotator. _
+
+- Description: Layout configurations can be made for conversations (messages), affecting the layout of the annotation page as seen by the annotator. _
 Default is 1 column, you can choose to configure it as 2, 3 or 4 columns.
-_ Description: Multi-column layout logic - one column for each question or reply, arranged horizontally according to the order of uploading, and line feed after exceeding the configured number of columns.
-Example
+
+- Description: Multi-column layout logic - one column for each question or reply, arranged horizontally according to the order of uploading, and line feed after exceeding the configured number of columns.
+
+**Example**
 
 <!--StartFragment--><div data-page-id="LmLPda8tjomVzlxZA6Mchexzn1b" data-docx-has-block-data="true"><div>
 1-column | 2-column
