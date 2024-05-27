@@ -1,3 +1,8 @@
+<div align="center">
+  <video width="800"height="800" controls>
+    <source src="https://github.com/opendatalab/LabelLLM/assets/154008929/2280f1cb-9ecd-4fe0-a98c-0a6ead5d21f0" type="video/mp4">
+  </video>
+</div>
 
 <div align="center">
 <article style="display: flex; flex-direction: column; align-items: center; justify-content: center;">
