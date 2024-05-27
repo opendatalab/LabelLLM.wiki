@@ -1,4 +1,5 @@
 
+
 <div align="center">
 <article style="display: flex; flex-direction: column; align-items: center; justify-content: center;">
  <p align="center"><img width="400" alt="LOGO(1)" src="https://github.com/opendatalab/LabelLLM/assets/154008929/86cf7026-c0d6-4cad-8be5-82ae541f9813"></p>
@@ -20,18 +21,15 @@ LabelLLM是一个开源的数据标注平台，致力于优化对于大型语言
 LabelLLM以其可适应性强的框架而脱颖而出，提供了一系列可定制的任务特定工具，以满足数据标注项目的多样化需求。这种灵活性允许平台无缝集成到各种任务参数中，使其成为模型训练数据准备阶段的宝贵资产。
 
 <div align="center">
- <img width="30%" src="https://github.com/opendatalab/LabelLLM/assets/154008929/14bd269d-ce72-4c6f-987f-dc1230dc5aaa">
+ <img width="35%" src="https://github.com/opendatalab/LabelLLM/assets/154008929/5dfe230b-0fe5-4cf2-9394-2fa1a01e36b0">
 </img>
 </div>
 
 #### 多模态数据支持
 LabelLLM认识到数据多样性的重要性，并将其能力扩展到包括音频、图像和视频在内的多种数据类型。这种全面的方法确保用户可以在一个统一的平台上进行包含多种数据类型的复杂标注项目。
 
-<div align="center" style="
-    margin: 60px;
-    background: black;
-">
- <img width="30%" src="https://github.com/opendatalab/LabelLLM/assets/154008929/db4651a8-037f-4b86-8257-24dbdc4b5ed7">
+<div align="center">
+ <img width="35%" src="https://github.com/opendatalab/LabelLLM/assets/154008929/f0a8513a-ec28-42cc-9a07-87d9ddc0b882">
 </img>
 </div>
 
@@ -39,7 +37,7 @@ LabelLLM认识到数据多样性的重要性，并将其能力扩展到包括音
 为确保体现最高标准的质量和效率，LabelLLM设有全方位的任务管理系统。该系统提供实时监控标注进度和质量控制，从而保证所有项目的数据准备阶段的完整性和时效性。
 
 <div align="center">
- <img width="30%" src="https://github.com/opendatalab/LabelLLM/assets/154008929/637c5da9-d86f-46b1-8356-e6febdb1ca26">
+ <img width="35%" src="https://github.com/opendatalab/LabelLLM/assets/154008929/192cbad1-1730-4355-86d3-b80b3112b6ba">
 </img>
 </div>
 
