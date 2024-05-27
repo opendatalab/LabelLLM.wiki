@@ -9,8 +9,8 @@ Enter your username + password to login or register.
 
 # Task Management
 
-## 2.1 Labeling tasks
-### 2.1.1 Creating tasks
+## 2.1 Labeling task
+### 2.1.1 Creating task
 #### Step1.Fill in basic information
 1. Fill in the task name and description.
 2. configure labeling rules: configure how many rounds a question needs to be answered (note: if the same question requires multiple labeling, the same person will be drawn at most once)
@@ -54,7 +54,7 @@ Example
 3 columns | 4 columns
 ![image](https://github.com/opendatalab/LabelLLM/assets/154008929/a6a29b88-5dcb-4747-ae03-f3544182737a) | ![image](https://github.com/opendatalab/LabelLLM/assets/154008929/fcfaf73f-dd7e-4069-b600-93d063b61572)
 
-### 2.1.2 Assigning tasks
+### 2.1.2 Assigning task
 #### 1. Preview configuration
 You can preview the task after uploading data. If the configured tools or uploaded data do not meet the requirements, please modify them before the task starts. Note: The labeling tools configured after the start of the task do not support modification.
 #### 2. Export configuration
