@@ -1,3 +1,15 @@
+
+<div align="center">
+<article style="display: flex; flex-direction: column; align-items: center; justify-content: center;">
+ <p align="center"><img width="400" alt="LOGO(1)" src="https://github.com/opendatalab/LabelLLM/assets/154008929/86cf7026-c0d6-4cad-8be5-82ae541f9813"></p>
+<h1 style="width: 100%; text-align: center;"></h1>
+    <p align="center">
+        <a href="https://github.com/opendatalab/LabelLLM/blob/main/README.md" >English</a> | 简体中文
+    </p>
+</article>
+
+</div>
+
 ## 产品介绍
 
 LabelLLM是一个开源的数据标注平台，致力于优化对于大型语言模型（LLM）开发不可或缺的数据标注过程。LabelLLM的设计理念旨在成为独立开发者和中小型研究团队提高标注效率的有力工具。它的核心在于通过提供全面的任务管理解决方案和多样化的多模态数据支持，简化并增强模型训练的数据注释过程的效率。
