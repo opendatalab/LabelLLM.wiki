@@ -62,6 +62,9 @@ LabelLLM支持预标注数据的一键载入，用户可以根据实际需要对
     <button>帮助中心 ‐ 标注员</button>
 </a>
 
+- <a href="https://github.com/opendatalab/LabelLLM/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98">  <button>常见问题</button></a>
+
+
 ## 本地部署
 
 > 安装部署视频:  https://www.youtube.com/watch?v=KXofJzCOafk
