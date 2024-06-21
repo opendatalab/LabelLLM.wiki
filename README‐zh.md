@@ -64,6 +64,42 @@ LabelLLM支持预标注数据的一键载入，用户可以根据实际需要对
 
 - <a href="https://github.com/opendatalab/LabelLLM/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98">  <button>常见问题</button></a>
 
+## Video Tutorial
+
+Click on the image below to watch the video:
+
+<div align="center">
+  <a href="https://www.youtube.com/watch?v=YObHzZWwDdw">
+    <img src="https://img.youtube.com/vi/YObHzZWwDdw/maxresdefault.jpg" alt="Watch the video" width="600" />
+  </a>
+</div>
+
+
+<div align="center">
+  <a href="https://www.youtube.com/watch?v=Hp2eprDcWEA&t=2s">
+    <img src="https://img.youtube.com/vi/Hp2eprDcWEA/maxresdefault.jpg" alt="Watch the video" width="600" />
+  </a>
+</div>
+
+## Video Tutorial
+
+点击下方图片观看观看:
+
+<div align="center">
+  <a href="https://www.youtube.com/watch?v=YObHzZWwDdw">
+    <img src="https://img.youtube.com/vi/YObHzZWwDdw/maxresdefault.jpg" alt="Watch the video" width="600" />
+  </a>
+</div>
+
+
+<div align="center">
+  <a href="https://www.youtube.com/watch?v=Hp2eprDcWEA&t=2s">
+    <img src="https://img.youtube.com/vi/Hp2eprDcWEA/maxresdefault.jpg" alt="Watch the video" width="600" />
+  </a>
+</div>
+
+
+
 
 ## 本地部署
 
