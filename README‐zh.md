@@ -162,6 +162,19 @@ git config --global core.autocrlf input
 方案一：改变当前目录名, 即执行 `docker compose up` 的目录名, `LabelLLM` 改为 `LabelLM-xxx`，然后重装一次。
 
 方案二：如果比较了解 docker 可以手动删除 docker 挂载路径，重新部署
-![企业微信截图_17183555263699](https://github.com/opendatalab/LabelLLM/assets/154008929/1d75ec77-28f5-472c-803a-fbe7821fc8d6)
+
+<img width="400" alt="e353491e40a18364cc2106a5c41ae42" src="https://github.com/opendatalab/LabelLLM/assets/154008929/1d75ec77-28f5-472c-803a-fbe7821fc8d6">
+
+### 如何使用json一键配置任务格式以及上传数据
+
+请参考以下文档：
+
+ <a href="https://github.com/opendatalab/LabelLLM/wiki/%E4%BB%BB%E5%8A%A1%E9%85%8D%E7%BD%AE%E6%A0%BC%E5%BC%8F
+">  <button>任务配置格式</button></a>
+
+<a href="https://github.com/opendatalab/LabelLLM/wiki/%E6%95%B0%E6%8D%AE%E4%B8%8A%E4%BC%A0%E6%A0%BC%E5%BC%8F
+">  <button>数据上传格式</button></a>
+
+
 
 
