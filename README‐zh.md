@@ -143,7 +143,7 @@ MINIO_ACCESS_KEY_SECRET = XK4uxD1czzYFJCRTcM70jVrchccBdy6C
 前端文档 [配置文件](https://github.com/opendatalab/LabelLLM/blob/v1.0.0/frontend/README.md)
 
 ## 常见问题
-### windows docker build 失败
+#### 1. windows docker build 失败
 
 > /app/scripts/start.sh:2:set:Illegal option-
 
@@ -159,12 +159,12 @@ git config --global core.autocrlf input
 
 这样，当你在 Windows 上使用 `git clone` 或 `git pull` 时，Git 将不会更改行尾字符。
 
-### 无权限登录运营端
+#### 2. 无权限登录运营端
 
 初始登录的账号会被默认设置为管理员（拥有运营端权限），后续管理员账号都需要通过此账号设置，所以请勿忘记初始登录账号。
 
 
-### 忘记初次登录账号
+#### 3. 忘记初次登录账号
 
 方案一：改变当前目录名, 即执行 `docker compose up` 的目录名, `LabelLLM` 改为 `LabelLM-xxx`，然后重装一次。
 
@@ -172,7 +172,7 @@ git config --global core.autocrlf input
 
 <img width="400" alt="e353491e40a18364cc2106a5c41ae42" src="https://github.com/opendatalab/LabelLLM/assets/154008929/1d75ec77-28f5-472c-803a-fbe7821fc8d6">
 
-### 如何使用json一键配置任务格式以及上传数据
+#### 4. 如何使用json一键配置任务格式以及上传数据
 
 请参考以下文档：
 
@@ -182,7 +182,7 @@ git config --global core.autocrlf input
 <a href="https://github.com/opendatalab/LabelLLM/wiki/%E6%95%B0%E6%8D%AE%E4%B8%8A%E4%BC%A0%E6%A0%BC%E5%BC%8F
 ">  <button>数据上传格式</button></a>
 
-### 如何上传图片音视频
+#### 5. 如何上传图片音视频
 
 遵循Markdown插入图片音视频的方式，在jsonl文件中加入想要上传的文件的URL即可。
 
