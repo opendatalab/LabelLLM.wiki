@@ -182,6 +182,10 @@ git config --global core.autocrlf input
 <a href="https://github.com/opendatalab/LabelLLM/wiki/%E6%95%B0%E6%8D%AE%E4%B8%8A%E4%BC%A0%E6%A0%BC%E5%BC%8F
 ">  <button>数据上传格式</button></a>
 
+### 如何上传图片音视频
 
+遵循Markdown插入图片音视频的方式，在jsonl文件中加入想要上传的文件的URL即可。
+
+eg. 上传图片可以使用如下格式：![](图片有效链接网址)
 
 
