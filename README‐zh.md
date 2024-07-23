@@ -135,6 +135,7 @@ MINIO_ACCESS_KEY_SECRET = XK4uxD1czzYFJCRTcM70jVrchccBdy6C
 
 ## 友情链接
 - [LabelU](https://github.com/opendatalab/labelU)(Opendatalab另一多模态标注神器）
+- [MinerU](https://github.com/opendatalab/MinerU) (一站式高质量数据提取工具)
 
 ## 配置详情
 
