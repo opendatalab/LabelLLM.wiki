@@ -12,7 +12,7 @@
   </a>
 <h1 style="width: 100%; text-align: center;"></h1>
     <p align="center">
-        <a href="https://github.com/opendatalab/LabelLLM/blob/v1.0.0/README.md" >English</a> | 简体中文
+        <a href="https://github.com/opendatalab/LabelLLM" >English</a> | 简体中文
     </p>
 </article>
 
