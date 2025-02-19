@@ -51,6 +51,10 @@ https://github.com/user-attachments/assets/1acb2096-38dc-4225-8aa5-bdb616862679
 
 ## 快速开始
 
+-  <a href="https://labelu-llm-demo.shlab.tech/operator/task">
+    <button>在线体验</button>
+</a>
+
 -  <a href="https://github.com/opendatalab/LabelLLM/wiki/%E5%B8%AE%E5%8A%A9%E4%B8%AD%E5%BF%83-%E2%80%90-%E8%BF%90%E8%90%A5%E7%AB%AF">
     <button>帮助中心 ‐ 运营端</button>
 </a>
