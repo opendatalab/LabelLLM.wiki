@@ -88,8 +88,9 @@ Number of questions to be marked, number of questions in the process of marking,
 #### 5. Marking details
   1. You can view the number of questions answered, the number of unmet questions, and the rate of unmet questions for users who have actually participated in labeling.
     - The number of unmet questions refers to the number of questions manually called back by the operator.
-  2. button "View": view all the results of this person's answers
+  2. button "View": view all the results of this person's answers.
   3. button "Call back": you can specify the annotator to call back the questions marked by this annotator, the call back scope: except for the remaining questions that have been judged as "unattained".
+  4. button "Create New Task from This": Allows filtering topics annotated by a specific annotator to quickly create a new annotation task, while supporting loading previous annotation results as pre-annotations into the new task.
 #### 6. Download
 Support downloading annotation results + annotation records (see who annotated each question, when it was annotated, etc.)
 #### 7. View questions
